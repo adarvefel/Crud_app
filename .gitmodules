@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/adarvefel/Crud-back.git
+[submodule "front"]
+	path = front
+	url = https://github.com/adarvefel/Crud-front.git
